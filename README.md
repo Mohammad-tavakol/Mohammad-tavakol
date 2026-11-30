@@ -1,4 +1,4 @@
-# Hi, I'm Mohammad Tavakol Sadrabadi
+# Hi, I'm Mohammad 👋
 
 **Research Fellow at WMG, University of Warwick**
 
