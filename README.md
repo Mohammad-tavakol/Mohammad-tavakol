@@ -88,19 +88,6 @@ My doctoral research focused on **UAV-swarm-assisted wildfire monitoring and for
 
 This work motivated my broader interest in combining **physical models, sparse observations, machine learning, and uncertainty-aware computational methods** for complex engineering systems.
 
----
-
-## Research philosophy
-
-I am particularly interested in problems where neither physics-based modelling nor machine learning is sufficient on its own.
-
-My work therefore focuses on combining:
-
-**physics + data + uncertainty + computation**
-
-to build models that are not only predictive, but also interpretable and useful for engineering decision-making.
-
----
 
 ## Current affiliation
 
