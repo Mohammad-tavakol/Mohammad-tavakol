@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi there, I’m Mohammad 👋
 
-<!--
-**Mohammad-tavakol/Mohammad-tavakol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work on probabilistic modelling and digital twins for battery electrode
+manufacturing. My earlier research covered wildfire modelling and
+near-surface wind estimation.
 
-Here are some ideas to get you started:
+## Research interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Machine learning and uncertainty quantification
+- Process modelling and digital twins for battery manufacturing
+
+## Selected research
+
+- [FireWind](https://github.com/Mohammad-tavakol/FireWind-Dataset-and-Codes)
+  — Near-surface wind estimation from sparse aerial measurements
+- [Forest cover estimation](https://github.com/Mohammad-tavakol/Forest-Cover-estimation)
+  — Vegetation classification for wildfire modelling
