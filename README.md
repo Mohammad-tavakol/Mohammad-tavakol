@@ -88,15 +88,6 @@ My doctoral research focused on **UAV-swarm-assisted wildfire monitoring and for
 
 This work motivated my broader interest in combining **physical models, sparse observations, machine learning, and uncertainty-aware computational methods** for complex engineering systems.
 
-
-## Current affiliation
-
-**Research Fellow**  
-WMG — University of Warwick, UK  
-Energy Innovation Centre
-
-Research areas: **Battery Manufacturing · Digital Twins · Scientific Machine Learning · Multi-Physics Modelling · Uncertainty Quantification**
-
 ---
 
 ## Open science
